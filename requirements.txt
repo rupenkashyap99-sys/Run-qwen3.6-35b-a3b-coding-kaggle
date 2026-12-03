@@ -1,0 +1,2 @@
+# Kaggle notebook uses the preinstalled Python environment.
+requests>=2.31.0

@@ -25,6 +25,20 @@ GitHub shows a **Copy** control on the code block below. Tap it to copy the comp
 https://www.kaggle.com/kernels/welcome?src=https://raw.githubusercontent.com/rupenkashyap99-sys/Run-qwen3.6-35b-a3b-coding-kaggle/main/notebooks/Run_Qwen_Ollama_Kaggle.ipynb
 ```
 
+### GitHub import link (manual import)
+
+If the Kaggle button does not open the notebook, import it from GitHub inside Kaggle:
+
+1. Open Kaggle Notebooks.
+2. Choose **File → Open/Upload Notebook → GitHub** (menu wording may vary).
+3. Paste this GitHub notebook URL:
+
+```text
+https://github.com/rupenkashyap99-sys/Run-qwen3.6-35b-a3b-coding-kaggle/blob/main/notebooks/Run_Qwen_Ollama_Kaggle.ipynb
+```
+
+[Open notebook source on GitHub](https://github.com/rupenkashyap99-sys/Run-qwen3.6-35b-a3b-coding-kaggle/blob/main/notebooks/Run_Qwen_Ollama_Kaggle.ipynb).
+
 ## Before running
 
 1. In Kaggle, enable Internet and choose a GPU accelerator.

@@ -9,14 +9,28 @@ Ollama-only Kaggle notebook adapted from [DevZoneX Strata Kaggle](https://github
 - API verification: after model download and server startup
 - API/access information: separate final notebook cell
 
-## Run
+## Import notebook into Kaggle
 
-1. Open [the notebook](notebooks/Run_Qwen_Ollama_Kaggle.ipynb).
-2. In Kaggle, enable Internet and choose a GPU accelerator.
-3. Run cells in order. The notebook has six compact code cells.
-4. For a remote named Cloudflare Tunnel, add Kaggle Secret `CLOUDFLARE_TUNNEL_TOKEN`. Configure Cloudflare Access for the tunnel hostname before connecting a remote client.
+Click the Kaggle import button:
 
-[![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/kernels/welcome?src=https://github.com/rupenkashyap99-sys/Run-qwen3.6-35b-a3b-coding-kaggle/blob/main/notebooks/Run_Qwen_Ollama_Kaggle.ipynb)
+[![Import Notebook to Kaggle](https://img.shields.io/badge/Import%20Notebook-Kaggle-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/kernels/welcome?src=https://github.com/rupenkashyap99-sys/Run-qwen3.6-35b-a3b-coding-kaggle/blob/main/notebooks/Run_Qwen_Ollama_Kaggle.ipynb)
+
+Or open the notebook directly: [Run_Qwen_Ollama_Kaggle.ipynb](https://github.com/rupenkashyap99-sys/Run-qwen3.6-35b-a3b-coding-kaggle/blob/main/notebooks/Run_Qwen_Ollama_Kaggle.ipynb).
+
+### Copy Kaggle import link
+
+GitHub shows a **Copy** control on the code block below. Tap it to copy the complete import URL.
+
+```text
+https://www.kaggle.com/kernels/welcome?src=https://github.com/rupenkashyap99-sys/Run-qwen3.6-35b-a3b-coding-kaggle/blob/main/notebooks/Run_Qwen_Ollama_Kaggle.ipynb
+```
+
+## Before running
+
+1. In Kaggle, enable Internet and choose a GPU accelerator.
+2. Open the imported notebook and run cells from top to bottom.
+3. For a remote named Cloudflare Tunnel, add Kaggle Secret `CLOUDFLARE_TUNNEL_TOKEN`.
+4. Configure Cloudflare Access for the tunnel hostname before connecting a remote client.
 
 ## Important security and compatibility notes
 
@@ -26,11 +40,11 @@ The requested model tag must exist in the Ollama registry. If `ollama pull` cann
 
 ## Notebook layout
 
-1. Configuration
+1. User configuration
 2. Install Ollama and cloudflared
 3. Hardware preflight and model download
 4. Start Ollama and optional named tunnel
 5. Verify API and write OpenCode config
-6. Final API/access information (separate cell)
+6. Final API/access information (separate last code cell)
 
 Model weights are not included. Follow the model publisher's license and terms.

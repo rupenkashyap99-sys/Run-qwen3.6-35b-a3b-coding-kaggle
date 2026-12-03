@@ -13,7 +13,7 @@ Ollama-only Kaggle notebook adapted from [DevZoneX Strata Kaggle](https://github
 
 Click the Kaggle import button:
 
-[![Import Notebook to Kaggle](https://img.shields.io/badge/Import%20Notebook-Kaggle-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/kernels/welcome?src=https://github.com/rupenkashyap99-sys/Run-qwen3.6-35b-a3b-coding-kaggle/blob/main/notebooks/Run_Qwen_Ollama_Kaggle.ipynb)
+[![Import Notebook to Kaggle](https://img.shields.io/badge/Import%20Notebook-Kaggle-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/kernels/welcome?src=https://raw.githubusercontent.com/rupenkashyap99-sys/Run-qwen3.6-35b-a3b-coding-kaggle/main/notebooks/Run_Qwen_Ollama_Kaggle.ipynb)
 
 Or open the notebook directly: [Run_Qwen_Ollama_Kaggle.ipynb](https://github.com/rupenkashyap99-sys/Run-qwen3.6-35b-a3b-coding-kaggle/blob/main/notebooks/Run_Qwen_Ollama_Kaggle.ipynb).
 
@@ -22,7 +22,7 @@ Or open the notebook directly: [Run_Qwen_Ollama_Kaggle.ipynb](https://github.com
 GitHub shows a **Copy** control on the code block below. Tap it to copy the complete import URL.
 
 ```text
-https://www.kaggle.com/kernels/welcome?src=https://github.com/rupenkashyap99-sys/Run-qwen3.6-35b-a3b-coding-kaggle/blob/main/notebooks/Run_Qwen_Ollama_Kaggle.ipynb
+https://www.kaggle.com/kernels/welcome?src=https://raw.githubusercontent.com/rupenkashyap99-sys/Run-qwen3.6-35b-a3b-coding-kaggle/main/notebooks/Run_Qwen_Ollama_Kaggle.ipynb
 ```
 
 ## Before running
